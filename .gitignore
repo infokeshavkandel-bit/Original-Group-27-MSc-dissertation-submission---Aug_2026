@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+.env
+
+.DS_Store
+
+models/*.pkl
+
+# NOTE: outputs/ and data/processed/ are intentionally NOT ignored (see below).
+# They used to be, but the deployed Streamlit app reads model_features.csv,
+# affordability.csv, shap_explanations.csv and the chart PNGs directly from
+# these folders — ignoring them meant the app had no data to load once deployed.
+
+# Large raw datasets stay out of git — redownload locally via the scripts in src/data/
+data/raw/

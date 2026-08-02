@@ -1,0 +1,317 @@
+local_authority_code,local_authority_name,region,median_rent,median_annual_earnings,rent_to_income_pct,affordability_flag
+E06000001,Hartlepool,North East,561,28830.0,23.4,Affordable
+E06000002,Middlesbrough,North East,707,30253.0,28.0,Affordable
+E06000003,Redcar and Cleveland,North East,645,28630.0,27.0,Affordable
+E06000004,Stockton-on-Tees,North East,738,29877.0,29.6,Affordable
+E06000005,Darlington,North East,676,30100.0,27.0,Affordable
+E06000006,Halton,North West,738,29819.0,29.7,Affordable
+E06000007,Warrington,North West,885,34144.0,31.1,Unaffordable
+E06000008,Blackburn with Darwen,North West,711,27502.0,31.0,Unaffordable
+E06000009,Blackpool,North West,704,27979.0,30.2,Unaffordable
+E06000010,"Kingston upon Hull, City of",Yorkshire and The Humber,690,27309.0,30.3,Unaffordable
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,721,31881.0,27.1,Affordable
+E06000012,North East Lincolnshire,Yorkshire and The Humber,618,28898.0,25.7,Affordable
+E06000013,North Lincolnshire,Yorkshire and The Humber,645,30012.0,25.8,Affordable
+E06000014,York,Yorkshire and The Humber,1182,32961.0,43.0,Unaffordable
+E06000015,Derby,East Midlands,852,30467.0,33.6,Unaffordable
+E06000016,Leicester,East Midlands,1024,27858.0,44.1,Unaffordable
+E06000017,Rutland,East Midlands,964,39559.0,29.2,Affordable
+E06000018,Nottingham,East Midlands,1006,26512.0,45.5,Unaffordable
+E06000019,"Herefordshire, County of",West Midlands,809,29361.0,33.1,Unaffordable
+E06000020,Telford and Wrekin,West Midlands,856,31459.0,32.7,Unaffordable
+E06000021,Stoke-on-Trent,West Midlands,709,29041.0,29.3,Affordable
+E06000022,Bath and North East Somerset,South West,1881,32481.0,69.5,Unaffordable
+E06000023,"Bristol, City of",South West,1883,34051.0,66.4,Unaffordable
+E06000024,North Somerset,South West,1197,32996.0,43.5,Unaffordable
+E06000025,South Gloucestershire,South West,1450,35002.0,49.7,Unaffordable
+E06000026,Plymouth,South West,994,28992.0,41.1,Unaffordable
+E06000027,Torbay,South West,908,28963.0,37.6,Unaffordable
+E06000030,Swindon,South West,1089,33135.0,39.4,Unaffordable
+E06000031,Peterborough,East of England,981,29828.0,39.5,Unaffordable
+E06000032,Luton,East of England,1217,28741.0,50.8,Unaffordable
+E06000033,Southend-on-Sea,East of England,1287,33594.0,46.0,Unaffordable
+E06000034,Thurrock,East of England,1366,36407.0,45.0,Unaffordable
+E06000035,Medway,South East,1238,33857.0,43.9,Unaffordable
+E06000036,Bracknell Forest,South East,1490,36067.0,49.6,Unaffordable
+E06000037,West Berkshire,South East,1290,38513.0,40.2,Unaffordable
+E06000038,Reading,South East,1577,35454.0,53.4,Unaffordable
+E06000039,Slough,South East,1575,35521.0,53.2,Unaffordable
+E06000040,Windsor and Maidenhead,South East,1818,37653.0,57.9,Unaffordable
+E06000041,Wokingham,South East,1482,43538.0,40.8,Unaffordable
+E06000042,Milton Keynes,South East,1336,36061.0,44.5,Unaffordable
+E06000043,Brighton and Hove,South East,1816,33506.0,65.0,Unaffordable
+E06000044,Portsmouth,South East,1366,30962.0,52.9,Unaffordable
+E06000045,Southampton,South East,1250,32907.0,45.6,Unaffordable
+E06000046,Isle of Wight,South East,946,26740.0,42.5,Unaffordable
+E06000047,County Durham,North East,638,29718.0,25.8,Affordable
+E06000049,Cheshire East,North West,979,33221.0,35.4,Unaffordable
+E06000050,Cheshire West and Chester,North West,974,32391.0,36.1,Unaffordable
+E06000051,Shropshire,West Midlands,813,29603.0,33.0,Unaffordable
+E06000052,Cornwall,South West,1003,28210.0,42.7,Unaffordable
+E06000054,Wiltshire,South West,1064,31873.0,40.1,Unaffordable
+E06000055,Bedford,East of England,1168,35987.0,38.9,Unaffordable
+E06000056,Central Bedfordshire,East of England,1247,36622.0,40.9,Unaffordable
+E06000057,Northumberland,North East,679,30456.0,26.8,Affordable
+E06000058,"Bournemouth, Christchurch and Poole",South West,1404,31848.0,52.9,Unaffordable
+E06000059,Dorset,South West,1041,31444.0,39.7,Unaffordable
+E06000060,Buckinghamshire,South East,1477,35937.0,49.3,Unaffordable
+E06000061,North Northamptonshire,East Midlands,984,32882.0,35.9,Unaffordable
+E06000062,West Northamptonshire,East Midlands,1072,33059.0,38.9,Unaffordable
+E06000063,Cumberland,North West,666,33840.0,23.6,Affordable
+E06000064,Westmorland and Furness,North West,805,33988.0,28.4,Affordable
+E06000065,North Yorkshire,Yorkshire and The Humber,833,30683.0,32.6,Unaffordable
+E06000066,Somerset,South West,990,29908.0,39.7,Unaffordable
+E07000008,Cambridge,East of England,1805,38711.0,56.0,Unaffordable
+E07000009,East Cambridgeshire,East of England,1024,34311.0,35.8,Unaffordable
+E07000010,Fenland,East of England,835,30125.0,33.3,Unaffordable
+E07000011,Huntingdonshire,East of England,1047,33375.0,37.6,Unaffordable
+E07000012,South Cambridgeshire,East of England,1407,42690.0,39.6,Unaffordable
+E07000032,Amber Valley,East Midlands,789,30823.0,30.7,Unaffordable
+E07000033,Bolsover,East Midlands,704,29674.0,28.5,Affordable
+E07000034,Chesterfield,East Midlands,738,30621.0,28.9,Affordable
+E07000035,Derbyshire Dales,East Midlands,805,33700.0,28.7,Affordable
+E07000036,Erewash,East Midlands,834,31673.0,31.6,Unaffordable
+E07000037,High Peak,East Midlands,907,32258.0,33.7,Unaffordable
+E07000038,North East Derbyshire,East Midlands,774,30931.0,30.0,Affordable
+E07000039,South Derbyshire,East Midlands,874,35452.0,29.6,Affordable
+E07000040,East Devon,South West,973,32154.0,36.3,Unaffordable
+E07000041,Exeter,South West,1314,29531.0,53.4,Unaffordable
+E07000042,Mid Devon,South West,873,31908.0,32.8,Unaffordable
+E07000043,North Devon,South West,845,28386.0,35.7,Unaffordable
+E07000044,South Hams,South West,1000,29721.0,40.4,Unaffordable
+E07000045,Teignbridge,South West,951,28911.0,39.5,Unaffordable
+E07000046,Torridge,South West,787,28752.0,32.8,Unaffordable
+E07000047,West Devon,South West,839,26556.0,37.9,Unaffordable
+E07000061,Eastbourne,South East,1162,31199.0,44.7,Unaffordable
+E07000062,Hastings,South East,1006,29323.0,41.2,Unaffordable
+E07000063,Lewes,South East,1323,33088.0,48.0,Unaffordable
+E07000064,Rother,South East,1165,30790.0,45.4,Unaffordable
+E07000065,Wealden,South East,1266,33376.0,45.5,Unaffordable
+E07000066,Basildon,East of England,1410,34133.0,49.6,Unaffordable
+E07000067,Braintree,East of England,1232,34546.0,42.8,Unaffordable
+E07000068,Brentwood,East of England,1613,39864.0,48.6,Unaffordable
+E07000069,Castle Point,East of England,1249,35975.0,41.7,Unaffordable
+E07000070,Chelmsford,East of England,1445,35791.0,48.4,Unaffordable
+E07000071,Colchester,East of England,1211,31589.0,46.0,Unaffordable
+E07000072,Epping Forest,East of England,1842,38171.0,57.9,Unaffordable
+E07000073,Harlow,East of England,1517,30654.0,59.4,Unaffordable
+E07000074,Maldon,East of England,1151,32599.0,42.4,Unaffordable
+E07000075,Rochford,East of England,1296,38107.0,40.8,Unaffordable
+E07000076,Tendring,East of England,1051,29545.0,42.7,Unaffordable
+E07000077,Uttlesford,East of England,1283,41006.0,37.5,Unaffordable
+E07000078,Cheltenham,South West,1249,36014.0,41.6,Unaffordable
+E07000079,Cotswold,South West,1255,32927.0,45.7,Unaffordable
+E07000080,Forest of Dean,South West,823,36589.0,27.0,Affordable
+E07000081,Gloucester,South West,1105,30455.0,43.5,Unaffordable
+E07000082,Stroud,South West,1039,33495.0,37.2,Unaffordable
+E07000083,Tewkesbury,South West,1020,31603.0,38.7,Unaffordable
+E07000084,Basingstoke and Deane,South East,1317,39279.0,40.2,Unaffordable
+E07000085,East Hampshire,South East,1260,39682.0,38.1,Unaffordable
+E07000086,Eastleigh,South East,1210,34474.0,42.1,Unaffordable
+E07000087,Fareham,South East,1213,38851.0,37.5,Unaffordable
+E07000088,Gosport,South East,1158,34256.0,40.6,Unaffordable
+E07000089,Hart,South East,1418,39341.0,43.3,Unaffordable
+E07000090,Havant,South East,1135,30819.0,44.2,Unaffordable
+E07000091,New Forest,South East,1240,31344.0,47.5,Unaffordable
+E07000092,Rushmoor,South East,1380,33734.0,49.1,Unaffordable
+E07000093,Test Valley,South East,1215,35314.0,41.3,Unaffordable
+E07000094,Winchester,South East,1505,38352.0,47.1,Unaffordable
+E07000095,Broxbourne,East of England,1665,37283.0,53.6,Unaffordable
+E07000096,Dacorum,East of England,1579,36473.0,52.0,Unaffordable
+E07000098,Hertsmere,East of England,1802,36159.0,59.8,Unaffordable
+E07000099,North Hertfordshire,East of England,1421,42703.0,39.9,Unaffordable
+E07000102,Three Rivers,East of England,1809,39615.0,54.8,Unaffordable
+E07000103,Watford,East of England,1814,37172.0,58.6,Unaffordable
+E07000105,Ashford,South East,1243,32991.0,45.2,Unaffordable
+E07000106,Canterbury,South East,1276,30188.0,50.7,Unaffordable
+E07000107,Dartford,South East,1562,36210.0,51.8,Unaffordable
+E07000108,Dover,South East,1012,33704.0,36.0,Unaffordable
+E07000109,Gravesham,South East,1328,35065.0,45.4,Unaffordable
+E07000110,Maidstone,South East,1290,34151.0,45.3,Unaffordable
+E07000111,Sevenoaks,South East,1790,34969.0,61.4,Unaffordable
+E07000112,Folkestone and Hythe,South East,1161,33355.0,41.8,Unaffordable
+E07000113,Swale,South East,1091,33647.0,38.9,Unaffordable
+E07000114,Thanet,South East,1109,28323.0,47.0,Unaffordable
+E07000115,Tonbridge and Malling,South East,1479,35106.0,50.6,Unaffordable
+E07000116,Tunbridge Wells,South East,1517,35319.0,51.5,Unaffordable
+E07000117,Burnley,North West,622,29680.0,25.1,Affordable
+E07000118,Chorley,North West,779,33337.0,28.0,Affordable
+E07000119,Fylde,North West,858,36020.0,28.6,Affordable
+E07000120,Hyndburn,North West,640,29647.0,25.9,Affordable
+E07000121,Lancaster,North West,807,29651.0,32.7,Unaffordable
+E07000122,Pendle,North West,652,26742.0,29.3,Affordable
+E07000123,Preston,North West,782,30038.0,31.2,Unaffordable
+E07000124,Ribble Valley,North West,810,34077.0,28.5,Affordable
+E07000125,Rossendale,North West,808,30487.0,31.8,Unaffordable
+E07000126,South Ribble,North West,793,32740.0,29.1,Affordable
+E07000127,West Lancashire,North West,799,31884.0,30.1,Unaffordable
+E07000128,Wyre,North West,726,29814.0,29.2,Affordable
+E07000129,Blaby,East Midlands,982,31950.0,36.9,Unaffordable
+E07000130,Charnwood,East Midlands,955,33550.0,34.2,Unaffordable
+E07000131,Harborough,East Midlands,962,34321.0,33.6,Unaffordable
+E07000132,Hinckley and Bosworth,East Midlands,926,31591.0,35.2,Unaffordable
+E07000133,Melton,East Midlands,791,26633.0,35.6,Unaffordable
+E07000134,North West Leicestershire,East Midlands,905,32252.0,33.7,Unaffordable
+E07000135,Oadby and Wigston,East Midlands,1024,28368.0,43.3,Unaffordable
+E07000136,Boston,East Midlands,796,27729.0,34.4,Unaffordable
+E07000137,East Lindsey,East Midlands,694,26705.0,31.2,Unaffordable
+E07000138,Lincoln,East Midlands,951,29824.0,38.3,Unaffordable
+E07000139,North Kesteven,East Midlands,828,30585.0,32.5,Unaffordable
+E07000140,South Holland,East Midlands,762,30196.0,30.3,Unaffordable
+E07000141,South Kesteven,East Midlands,838,29071.0,34.6,Unaffordable
+E07000142,West Lindsey,East Midlands,728,30741.0,28.4,Affordable
+E07000143,Breckland,East of England,920,28930.0,38.2,Unaffordable
+E07000144,Broadland,East of England,939,30920.0,36.4,Unaffordable
+E07000145,Great Yarmouth,East of England,833,28808.0,34.7,Unaffordable
+E07000146,King's Lynn and West Norfolk,East of England,935,30581.0,36.7,Unaffordable
+E07000147,North Norfolk,East of England,860,28421.0,36.3,Unaffordable
+E07000148,Norwich,East of England,1152,30421.0,45.4,Unaffordable
+E07000149,South Norfolk,East of England,981,32934.0,35.7,Unaffordable
+E07000170,Ashfield,East Midlands,785,27797.0,33.9,Unaffordable
+E07000171,Bassetlaw,East Midlands,718,28314.0,30.4,Unaffordable
+E07000172,Broxtowe,East Midlands,955,30966.0,37.0,Unaffordable
+E07000173,Gedling,East Midlands,892,30051.0,35.6,Unaffordable
+E07000174,Mansfield,East Midlands,779,28170.0,33.2,Unaffordable
+E07000175,Newark and Sherwood,East Midlands,794,29806.0,32.0,Unaffordable
+E07000176,Rushcliffe,East Midlands,1033,36705.0,33.8,Unaffordable
+E07000177,Cherwell,South East,1289,36568.0,42.3,Unaffordable
+E07000178,Oxford,South East,1958,36517.0,64.3,Unaffordable
+E07000179,South Oxfordshire,South East,1381,43026.0,38.5,Unaffordable
+E07000180,Vale of White Horse,South East,1333,38859.0,41.2,Unaffordable
+E07000181,West Oxfordshire,South East,1277,35388.0,43.3,Unaffordable
+E07000192,Cannock Chase,West Midlands,848,30178.0,33.7,Unaffordable
+E07000193,East Staffordshire,West Midlands,838,31517.0,31.9,Unaffordable
+E07000194,Lichfield,West Midlands,1096,33763.0,39.0,Unaffordable
+E07000195,Newcastle-under-Lyme,West Midlands,826,31205.0,31.8,Unaffordable
+E07000196,South Staffordshire,West Midlands,945,31766.0,35.7,Unaffordable
+E07000197,Stafford,West Midlands,891,33872.0,31.6,Unaffordable
+E07000198,Staffordshire Moorlands,West Midlands,716,31065.0,27.7,Affordable
+E07000199,Tamworth,West Midlands,938,33167.0,33.9,Unaffordable
+E07000200,Babergh,East of England,972,30118.0,38.7,Unaffordable
+E07000202,Ipswich,East of England,989,30928.0,38.4,Unaffordable
+E07000203,Mid Suffolk,East of England,994,31507.0,37.9,Unaffordable
+E07000207,Elmbridge,South East,1831,42607.0,51.6,Unaffordable
+E07000208,Epsom and Ewell,South East,1690,43006.0,47.2,Unaffordable
+E07000209,Guildford,South East,1728,39985.0,51.9,Unaffordable
+E07000210,Mole Valley,South East,1548,35341.0,52.6,Unaffordable
+E07000211,Reigate and Banstead,South East,1636,40014.0,49.1,Unaffordable
+E07000212,Runnymede,South East,1575,42203.0,44.8,Unaffordable
+E07000213,Spelthorne,South East,1631,37918.0,51.6,Unaffordable
+E07000214,Surrey Heath,South East,1508,37793.0,47.9,Unaffordable
+E07000215,Tandridge,South East,1622,33316.0,58.4,Unaffordable
+E07000216,Waverley,South East,1445,42326.0,41.0,Unaffordable
+E07000217,Woking,South East,1618,38172.0,50.9,Unaffordable
+E07000218,North Warwickshire,West Midlands,975,35067.0,33.4,Unaffordable
+E07000219,Nuneaton and Bedworth,West Midlands,916,32402.0,33.9,Unaffordable
+E07000220,Rugby,West Midlands,1038,41814.0,29.8,Affordable
+E07000221,Stratford-on-Avon,West Midlands,1135,34847.0,39.1,Unaffordable
+E07000222,Warwick,West Midlands,1238,39797.0,37.3,Unaffordable
+E07000223,Adur,South East,1383,30217.0,54.9,Unaffordable
+E07000224,Arun,South East,1224,29809.0,49.3,Unaffordable
+E07000225,Chichester,South East,1325,28585.0,55.6,Unaffordable
+E07000226,Crawley,South East,1482,34225.0,52.0,Unaffordable
+E07000227,Horsham,South East,1455,36448.0,47.9,Unaffordable
+E07000228,Mid Sussex,South East,1415,37705.0,45.0,Unaffordable
+E07000229,Worthing,South East,1311,32823.0,47.9,Unaffordable
+E07000234,Bromsgrove,West Midlands,979,36409.0,32.3,Unaffordable
+E07000235,Malvern Hills,West Midlands,940,28167.0,40.0,Unaffordable
+E07000236,Redditch,West Midlands,904,29113.0,37.3,Unaffordable
+E07000237,Worcester,West Midlands,965,32997.0,35.1,Unaffordable
+E07000238,Wychavon,West Midlands,938,29661.0,37.9,Unaffordable
+E07000239,Wyre Forest,West Midlands,821,29408.0,33.5,Unaffordable
+E07000240,St Albans,East of England,1925,45543.0,50.7,Unaffordable
+E07000241,Welwyn Hatfield,East of England,1482,37805.0,47.0,Unaffordable
+E07000242,East Hertfordshire,East of England,1503,44154.0,40.8,Unaffordable
+E07000243,Stevenage,East of England,1426,35747.0,47.9,Unaffordable
+E07000244,East Suffolk,East of England,834,30261.0,33.1,Unaffordable
+E07000245,West Suffolk,East of England,1177,33437.0,42.2,Unaffordable
+E08000001,Bolton,North West,883,29409.0,36.0,Unaffordable
+E08000002,Bury,North West,967,31687.0,36.6,Unaffordable
+E08000003,Manchester,North West,1352,30067.0,54.0,Unaffordable
+E08000004,Oldham,North West,917,29124.0,37.8,Unaffordable
+E08000005,Rochdale,North West,829,29535.0,33.7,Unaffordable
+E08000006,Salford,North West,1162,30495.0,45.7,Unaffordable
+E08000007,Stockport,North West,1100,33565.0,39.3,Unaffordable
+E08000008,Tameside,North West,920,29877.0,37.0,Unaffordable
+E08000009,Trafford,North West,1362,35593.0,45.9,Unaffordable
+E08000010,Wigan,North West,741,31615.0,28.1,Affordable
+E08000011,Knowsley,North West,814,32542.0,30.0,Affordable
+E08000012,Liverpool,North West,901,30947.0,34.9,Unaffordable
+E08000013,St. Helens,North West,790,31443.0,30.1,Unaffordable
+E08000014,Sefton,North West,928,29335.0,38.0,Unaffordable
+E08000015,Wirral,North West,838,32959.0,30.5,Unaffordable
+E08000017,Doncaster,Yorkshire and The Humber,689,31119.0,26.6,Affordable
+E08000018,Rotherham,Yorkshire and The Humber,679,29664.0,27.5,Affordable
+E08000021,Newcastle upon Tyne,North East,1204,30144.0,47.9,Unaffordable
+E08000022,North Tyneside,North East,838,31106.0,32.3,Unaffordable
+E08000023,South Tyneside,North East,726,28784.0,30.3,Unaffordable
+E08000024,Sunderland,North East,701,27989.0,30.1,Unaffordable
+E08000025,Birmingham,West Midlands,1088,30180.0,43.3,Unaffordable
+E08000026,Coventry,West Midlands,1017,33063.0,36.9,Unaffordable
+E08000027,Dudley,West Midlands,849,30822.0,33.1,Unaffordable
+E08000028,Sandwell,West Midlands,940,27652.0,40.8,Unaffordable
+E08000029,Solihull,West Midlands,1260,36672.0,41.2,Unaffordable
+E08000030,Walsall,West Midlands,908,29112.0,37.4,Unaffordable
+E08000031,Wolverhampton,West Midlands,934,31308.0,35.8,Unaffordable
+E08000032,Bradford,Yorkshire and The Humber,746,28424.0,31.5,Unaffordable
+E08000033,Calderdale,Yorkshire and The Humber,750,31708.0,28.4,Affordable
+E08000034,Kirklees,Yorkshire and The Humber,775,30238.0,30.8,Unaffordable
+E08000035,Leeds,Yorkshire and The Humber,1134,31679.0,43.0,Unaffordable
+E08000036,Wakefield,Yorkshire and The Humber,794,29954.0,31.8,Unaffordable
+E08000037,Gateshead,North East,790,29494.0,32.1,Unaffordable
+E08000038,Barnsley,Yorkshire and The Humber,678,31359.0,25.9,Affordable
+E08000039,Sheffield,Yorkshire and The Humber,922,31816.0,34.8,Unaffordable
+E09000002,Barking and Dagenham,London,1690,32911.0,61.6,Unaffordable
+E09000003,Barnet,London,1934,39239.0,59.1,Unaffordable
+E09000004,Bexley,London,1528,36883.0,49.7,Unaffordable
+E09000005,Brent,London,2005,34871.0,69.0,Unaffordable
+E09000006,Bromley,London,1675,43981.0,45.7,Unaffordable
+E09000007,Camden,London,2759,44088.0,75.1,Unaffordable
+E09000008,Croydon,London,1572,38080.0,49.5,Unaffordable
+E09000009,Ealing,London,2060,35665.0,69.3,Unaffordable
+E09000010,Enfield,London,1788,34962.0,61.4,Unaffordable
+E09000011,Greenwich,London,1952,39984.0,58.6,Unaffordable
+E09000012,Hackney,London,2622,40237.0,78.2,Unaffordable
+E09000013,Hammersmith and Fulham,London,2770,42811.0,77.6,Unaffordable
+E09000014,Haringey,London,2212,37563.0,70.7,Unaffordable
+E09000015,Harrow,London,1759,36000.0,58.6,Unaffordable
+E09000016,Havering,London,1564,40726.0,46.1,Unaffordable
+E09000017,Hillingdon,London,1557,36429.0,51.3,Unaffordable
+E09000018,Hounslow,London,1933,35301.0,65.7,Unaffordable
+E09000019,Islington,London,2828,47411.0,71.6,Unaffordable
+E09000020,Kensington and Chelsea,London,3591,46690.0,92.3,Unaffordable
+E09000021,Kingston upon Thames,London,1803,41833.0,51.7,Unaffordable
+E09000022,Lambeth,London,2527,43666.0,69.4,Unaffordable
+E09000023,Lewisham,London,1821,39505.0,55.3,Unaffordable
+E09000024,Merton,London,2114,43507.0,58.3,Unaffordable
+E09000025,Newham,London,1923,36080.0,64.0,Unaffordable
+E09000026,Redbridge,London,1725,37190.0,55.7,Unaffordable
+E09000027,Richmond upon Thames,London,2305,46594.0,59.4,Unaffordable
+E09000028,Southwark,London,2394,43006.0,66.8,Unaffordable
+E09000029,Sutton,London,1550,38359.0,48.5,Unaffordable
+E09000030,Tower Hamlets,London,2419,45183.0,64.2,Unaffordable
+E09000031,Waltham Forest,London,1763,37971.0,55.7,Unaffordable
+E09000032,Wandsworth,London,2599,49310.0,63.2,Unaffordable
+E09000033,Westminster,London,3163,45172.0,84.0,Unaffordable
+W06000001,Isle of Anglesey,Wales,706,29944.0,28.3,Affordable
+W06000002,Gwynedd,Wales,708,25179.0,33.7,Unaffordable
+W06000003,Conwy,Wales,781,28113.0,33.3,Unaffordable
+W06000004,Denbighshire,Wales,706,26812.0,31.6,Unaffordable
+W06000005,Flintshire,Wales,790,32675.0,29.0,Affordable
+W06000006,Wrexham,Wales,757,29752.0,30.5,Unaffordable
+W06000008,Ceredigion,Wales,714,29326.0,29.2,Affordable
+W06000009,Pembrokeshire,Wales,690,27243.0,30.4,Unaffordable
+W06000010,Carmarthenshire,Wales,680,30774.0,26.5,Affordable
+W06000011,Swansea,Wales,838,32091.0,31.3,Unaffordable
+W06000012,Neath Port Talbot,Wales,681,30709.0,26.6,Affordable
+W06000013,Bridgend,Wales,749,31475.0,28.6,Affordable
+W06000014,Vale of Glamorgan,Wales,984,31410.0,37.6,Unaffordable
+W06000015,Cardiff,Wales,1157,32756.0,42.4,Unaffordable
+W06000016,Rhondda Cynon Taf,Wales,748,29802.0,30.1,Unaffordable
+W06000018,Caerphilly,Wales,742,30854.0,28.9,Affordable
+W06000019,Blaenau Gwent,Wales,674,30734.0,26.3,Affordable
+W06000020,Torfaen,Wales,856,33201.0,30.9,Unaffordable
+W06000021,Monmouthshire,Wales,992,35020.0,34.0,Unaffordable
+W06000022,Newport,Wales,952,31495.0,36.3,Unaffordable
+W06000023,Powys,Wales,620,30275.0,24.6,Affordable
+W06000024,Merthyr Tydfil,Wales,754,31504.0,28.7,Affordable

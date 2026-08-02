@@ -1,0 +1,332 @@
+local_authority_name,crime_count,crime_density_index
+Adur,410,3.1
+Allerdale,567,4.3
+Amber Valley,950,7.2
+Arun,1470,11.15
+Ashfield,1017,7.71
+Ashford,904,6.85
+Babergh,415,3.14
+Barking and Dagenham,2172,16.47
+Barnet,3229,24.5
+Barnsley,2440,18.51
+Barrow-in-Furness,592,4.48
+Basildon,1670,12.67
+Basingstoke and Deane,1242,9.42
+Bassetlaw,936,7.1
+Bath and North East Somerset,1569,11.9
+Bedford,1670,12.67
+Bexley,1736,13.17
+Birmingham,13179,100.0
+Blaby,685,5.19
+Blackburn with Darwen,1611,12.22
+Blackpool,2388,18.11
+Blaenau Gwent,896,6.79
+Bolsover,645,4.89
+Bolton,8,0.05
+Boston,6,0.04
+"Bournemouth, Christchurch and Poole",3381,25.65
+Bracknell Forest,827,6.27
+Bradford,6565,49.81
+Braintree,918,6.96
+Breckland,704,5.33
+Brent,3883,29.46
+Brentwood,532,4.03
+Bridgend,1023,7.76
+Brighton and Hove,3420,25.94
+Bristol,6128,46.49
+Broadland,469,3.55
+Bromley,2583,19.59
+Bromsgrove,462,3.5
+Broxbourne,850,6.44
+Broxtowe,663,5.02
+Buckinghamshire,3119,23.66
+Burnley,1235,9.36
+Bury,5,0.03
+Caerphilly,1646,12.48
+Calderdale,2213,16.79
+Cambridge,1477,11.2
+Camden,3927,29.79
+Cannock Chase,759,5.75
+Canterbury,1517,11.5
+Cardiff,3785,28.71
+Carlisle,1014,7.69
+Carmarthenshire,1599,12.13
+Castle Point,484,3.67
+Central Bedfordshire,1840,13.96
+Ceredigion,1336,10.13
+Charnwood,1350,10.24
+Chelmsford,1387,10.52
+Cheltenham,9,0.06
+Cherwell,1077,8.17
+Cheshire East,2567,19.47
+Cheshire West and Chester,2409,18.27
+Chesterfield,983,7.45
+Chichester,930,7.05
+Chorley,838,6.35
+City of London,717,5.43
+Colchester,1618,12.27
+Conwy,1101,8.35
+Copeland,416,3.15
+Cornwall,3692,28.01
+Cotswold,5,0.03
+County Durham,6091,46.21
+Coventry,3102,23.53
+Craven,250,1.89
+Crawley,1413,10.71
+Croydon,3768,28.59
+Dacorum,1199,9.09
+Darlington,1259,9.55
+Dartford,1156,8.76
+Denbighshire,1010,7.66
+Derby,3270,24.81
+Derbyshire Dales,347,2.63
+Doncaster,3728,28.28
+Dorset,1867,14.16
+Dover,904,6.85
+Dudley,2301,17.45
+Ealing,3856,29.25
+East Cambridgeshire,465,3.52
+East Devon,639,4.84
+East Hampshire,514,3.89
+East Hertfordshire,996,7.55
+East Lindsey,15,0.11
+East Riding of Yorkshire,2113,16.03
+East Staffordshire,872,6.61
+East Suffolk,1241,9.41
+Eastbourne,1376,10.43
+Eastleigh,823,6.24
+Eden,332,2.51
+Elmbridge,791,5.99
+Enfield,3238,24.56
+Epping Forest,893,6.77
+Epsom and Ewell,575,4.36
+Erewash,958,7.26
+Exeter,1310,9.93
+Fareham,616,4.67
+Fenland,814,6.17
+Flintshire,1075,8.15
+Folkestone and Hythe,789,5.98
+Forest of Dean,1,0.0
+Fylde,518,3.92
+Gateshead,1806,13.7
+Gedling,677,5.13
+Gloucester,5,0.03
+Gosport,588,4.45
+Gravesham,831,6.3
+Great Yarmouth,1074,8.14
+Greenwich,2806,21.29
+Guildford,1079,8.18
+Gwynedd,1069,8.1
+Hackney,3432,26.04
+Halton,1012,7.67
+Hambleton,412,3.12
+Hammersmith and Fulham,2251,17.07
+Harborough,478,3.62
+Haringey,3129,23.74
+Harlow,984,7.46
+Harrogate,838,6.35
+Harrow,1902,14.43
+Hart,377,2.85
+Hartlepool,1315,9.97
+Hastings,1233,9.35
+Havant,1057,8.01
+Havering,2048,15.53
+Herefordshire,886,6.72
+Hertsmere,787,5.96
+High Peak,569,4.31
+Hillingdon,3291,24.97
+Hinckley and Bosworth,673,5.1
+Horsham,817,6.19
+Hounslow,2807,21.29
+Huntingdonshire,1181,8.95
+Hyndburn,863,6.54
+Ipswich,1208,9.16
+Isle of Anglesey,466,3.53
+Isle of Wight,1078,8.17
+Isles of Scilly,11,0.08
+Islington,3838,29.12
+Kensington and Chelsea,1997,15.15
+King's Lynn and West Norfolk,942,7.14
+Kingston upon Hull,3506,26.6
+Kingston upon Thames,1216,9.22
+Kirklees,3991,30.28
+Knowsley,1213,9.2
+Lambeth,4261,32.33
+Lancaster,1239,9.39
+Leeds,9419,71.47
+Leicester,4105,31.14
+Lewes,751,5.69
+Lewisham,3364,25.52
+Lichfield,664,5.03
+Lincoln,4,0.02
+Liverpool,5668,43.0
+Luton,1964,14.9
+Maidstone,1392,10.56
+Maldon,295,2.23
+Malvern Hills,335,2.53
+Manchester,4,0.02
+Mansfield,1128,8.55
+Medway,2609,19.79
+Melton,330,2.5
+Mendip,732,5.55
+Merthyr Tydfil,547,4.14
+Merton,1385,10.5
+Mid Devon,420,3.18
+Mid Suffolk,397,3.01
+Mid Sussex,949,7.19
+Middlesbrough,2500,18.96
+Milton Keynes,2882,21.86
+Mole Valley,572,4.33
+Monmouthshire,668,5.06
+Neath Port Talbot,1050,7.96
+New Forest,934,7.08
+Newark and Sherwood,817,6.19
+Newcastle upon Tyne,3370,25.57
+Newcastle-under-Lyme,995,7.54
+Newham,4503,34.16
+Newport,1954,14.82
+North Devon,655,4.96
+North East Derbyshire,703,5.33
+North East Lincolnshire,2118,16.06
+North Hertfordshire,822,6.23
+North Kesteven,3,0.02
+North Lincolnshire,1442,10.93
+North Norfolk,493,3.73
+North Northamptonshire,2924,22.18
+North Somerset,1709,12.96
+North Tyneside,1715,13.01
+North Warwickshire,474,3.59
+North West Leicestershire,703,5.33
+Northumberland,2490,18.89
+Norwich,1594,12.09
+Nottingham,4316,32.74
+Nuneaton and Bedworth,1274,9.66
+Oadby and Wigston,345,2.61
+Oldham,3,0.02
+Oxford,1496,11.34
+Pembrokeshire,1141,8.65
+Pendle,869,6.59
+Peterborough,2451,18.59
+Plymouth,2644,20.06
+Portsmouth,2522,19.13
+Powys,1316,9.98
+Preston,1761,13.36
+Reading,1909,14.48
+Redbridge,2753,20.88
+Redcar and Cleveland,1678,12.73
+Redditch,618,4.68
+Reigate and Banstead,1029,7.8
+Rhondda Cynon Taf,1855,14.07
+Ribble Valley,264,2.0
+Richmond upon Thames,1209,9.17
+Richmondshire,196,1.48
+Rochdale,6,0.04
+Rochford,431,3.26
+Rossendale,567,4.3
+Rother,725,5.49
+Rotherham,2885,21.88
+Rugby,777,5.89
+Runnymede,726,5.5
+Rushcliffe,596,4.52
+Rushmoor,719,5.45
+Rutland,190,1.43
+Ryedale,225,1.7
+Salford,8,0.05
+Sandwell,2995,22.72
+Scarborough,1250,9.48
+Sedgemoor,1350,10.24
+Sefton,2170,16.46
+Selby,527,3.99
+Sevenoaks,677,5.13
+Sheffield,5801,44.01
+Shropshire,1556,11.8
+Slough,1542,11.69
+Solihull,1736,13.17
+Somerset West and Taunton,1346,10.21
+South Cambridgeshire,931,7.06
+South Derbyshire,646,4.89
+South Gloucestershire,1975,14.98
+South Hams,389,2.94
+South Holland,7,0.05
+South Kesteven,5,0.03
+South Lakeland,629,4.77
+South Norfolk,585,4.43
+South Oxfordshire,679,5.14
+South Ribble,768,5.82
+South Somerset,1082,8.2
+South Staffordshire,632,4.79
+South Tyneside,1401,10.62
+Southampton,3111,23.6
+Southend-on-Sea,1978,15.0
+Southwark,4239,32.16
+Spelthorne,827,6.27
+St Albans,1041,7.89
+St. Helens,1414,10.72
+Stafford,1049,7.95
+Staffordshire Moorlands,556,4.21
+Stevenage,948,7.19
+Stockport,6,0.04
+Stockton-on-Tees,2755,20.9
+Stoke-on-Trent,3239,24.57
+Stratford-on-Avon,857,6.5
+Stroud,5,0.03
+Sunderland,2598,19.71
+Surrey Heath,515,3.9
+Sutton,1426,10.81
+Swale,1341,10.17
+Swansea,1938,14.7
+Swindon,1600,12.13
+Tameside,8,0.05
+Tamworth,601,4.55
+Tandridge,639,4.84
+Teignbridge,712,5.4
+Telford and Wrekin,1293,9.8
+Tendring,1359,10.31
+Test Valley,749,5.68
+Tewkesbury,5,0.03
+Thanet,1579,11.97
+Three Rivers,652,4.94
+Thurrock,1638,12.42
+Tonbridge and Malling,756,5.73
+Torbay,1475,11.19
+Torfaen,969,7.35
+Torridge,366,2.77
+Tower Hamlets,4521,34.3
+Trafford,1,0.0
+Tunbridge Wells,667,5.05
+Uttlesford,471,3.57
+Vale of Glamorgan,948,7.19
+Vale of White Horse,660,5.0
+Wakefield,3799,28.82
+Walsall,2843,21.57
+Waltham Forest,2554,19.37
+Wandsworth,2889,21.92
+Warrington,1375,10.43
+Warwick,1171,8.88
+Watford,1043,7.91
+Waverley,545,4.13
+Wealden,855,6.48
+Welwyn Hatfield,1072,8.13
+West Berkshire,1011,7.66
+West Devon,207,1.56
+West Lancashire,624,4.73
+West Lindsey,11,0.08
+West Northamptonshire,3776,28.65
+West Oxfordshire,542,4.11
+West Suffolk,965,7.32
+Westminster,6545,49.66
+Wigan,9,0.06
+Wiltshire,2721,20.64
+Winchester,780,5.91
+Windsor and Maidenhead,844,6.4
+Wirral,2205,16.72
+Woking,721,5.46
+Wokingham,754,5.71
+Wolverhampton,2520,19.12
+Worcester,928,7.03
+Worthing,1021,7.74
+Wrexham,1378,10.45
+Wychavon,716,5.43
+Wyre,827,6.27
+Wyre Forest,635,4.81
+York,1683,12.76
