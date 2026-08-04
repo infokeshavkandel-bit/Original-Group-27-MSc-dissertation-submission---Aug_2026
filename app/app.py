@@ -1,7 +1,7 @@
 """
 Phase 9, Step 13 — Streamlit dashboard combining all four modules' outputs.
 
-Run with:  streamlit run app/app.py
+Run it with:  streamlit run app/app.py
 
 What it shows for a searched Local Authority:
 - Predicted rent (from the Phase 5/6 model) vs. actual PIPR rent
